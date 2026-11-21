@@ -1,1 +1,1 @@
-(resources/documentation/Campus_Food_Pre_Order_System_SRS.pdf)
+[View SRS Report](https://github.com/tabassumhmm/campus-food-preorder-system/resources/documentation/Campus_Food_Pre_Order_System_SRS.pdf) 
