@@ -6,8 +6,8 @@ Welcome to the campus-food-preorder-system wiki!
 
 
  **Team Members:**
-1.Sumaiya Nasrin 2131353
-1.Fardeen Ishrak 2321487
-1.Muhtasin Morshed 2211162
-1.Sanjida Akter Jui 2320087
-1.Israt Jahan Samanta 2320481
+1. Sumaiya Nasrin 2131353
+1. Fardeen Ishrak 2321487
+1. Muhtasin Morshed 2211162
+1. Sanjida Akter Jui 2320087
+1. Israt Jahan Samanta 2320481
